@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "created_at_utc": "2026-04-28T13:02:12+03:00",
-  "updated_at_utc": "2026-11-30T00:41:03+02:00",
-  "last_successful_run_at_utc": "2026-11-30T00:41:04+02:00",
+  "updated_at_utc": "2026-11-30T10:07:14+02:00",
+  "last_successful_run_at_utc": "2026-11-30T10:07:14+02:00",
   "feeds": {
     "77c8ce0c6f94839664c4094a5ecfeaa1305840c298aec01cffa87b081a81501c": {
       "last_seen_published_at_utc": "2026-11-13T17:43:00+02:00",
@@ -15,8 +15,8 @@
       "source_name": "Latest stories for ZDNET in Security"
     },
     "30965a2c1d597de2f3c9ed1b36d5edceca23b1631476df2be589c1e8e35891ff": {
-      "last_seen_published_at_utc": "2026-11-23T08:36:04+02:00",
-      "last_seen_at_utc": "2026-11-23T22:07:15+02:00",
+      "last_seen_published_at_utc": "2026-11-30T01:50:14+02:00",
+      "last_seen_at_utc": "2026-11-30T10:06:02+02:00",
       "source_name": "Have I been pwned? latest breaches"
     },
     "3e47570b0c89c897c5d4319b8a2b5fd9b36a768f5d7ba7f67176098e16f0811e": {
@@ -35,8 +35,8 @@
       "source_name": "The Hacker News"
     },
     "dc34ea789fd5025957c820b1241ba574c20299ace8858aa7d025955495807449": {
-      "last_seen_published_at_utc": "2026-11-29T18:30:40+02:00",
-      "last_seen_at_utc": "2026-11-30T00:39:16+02:00",
+      "last_seen_published_at_utc": "2026-11-30T09:15:39+02:00",
+      "last_seen_at_utc": "2026-11-30T10:06:02+02:00",
       "source_name": "Security Affairs"
     },
     "d29b593216a19af377c55ba16cfe22502754eb8580602692ddbde81a70c4a635": {
@@ -45,8 +45,8 @@
       "source_name": "www.crowdstrike.com/blog"
     },
     "1c944410f3c64db869c30b11957ea3b7d7f1db2a4ff30c78df28cee79c36c545": {
-      "last_seen_published_at_utc": "2026-11-27T16:53:16+02:00",
-      "last_seen_at_utc": "2026-11-28T02:00:23+02:00",
+      "last_seen_published_at_utc": "2026-11-30T10:01:00+02:00",
+      "last_seen_at_utc": "2026-11-30T10:06:02+02:00",
       "source_name": "Malwarebytes Unpacked"
     },
     "852650ccf6c37cf65dae8352f0d05d556cab5e31a6ccaf89fa3478fdd6263d73": {
@@ -125,8 +125,8 @@
       "source_name": "The Tor Blog blogs"
     },
     "8c3f2ae81d19f940b8bbee70b2e042075129ec417e9e6eb2f17e6a0ef379d6d4": {
-      "last_seen_published_at_utc": "2026-11-23T09:58:47+02:00",
-      "last_seen_at_utc": "2026-11-23T22:07:15+02:00",
+      "last_seen_published_at_utc": "2026-11-30T06:14:45+02:00",
+      "last_seen_at_utc": "2026-11-30T10:06:02+02:00",
       "source_name": "Troy Hunt's Blog"
     },
     "92730a2cfaa07d1eac8767434558e311fee634cec6d890d52b5f8a536c0384b6": {
@@ -200,8 +200,8 @@
       "source_name": "Full Disclosure"
     },
     "54c82d1e3b57f4e637fcac5123d1bd29750cfc9c60b68c9504d3a594fb6cc40f": {
-      "last_seen_published_at_utc": "2026-11-28T10:08:11+02:00",
-      "last_seen_at_utc": "2026-11-28T18:49:31+02:00",
+      "last_seen_published_at_utc": "2026-11-30T07:46:07+02:00",
+      "last_seen_at_utc": "2026-11-30T10:06:02+02:00",
       "source_name": "The Hacker News"
     },
     "4b3f20cce0f7c6c37b257785602350eca8358d1062c320f8efd626bb5f8bf8d7": {
@@ -255,8 +255,8 @@
       "source_name": "Netflix TechBlog - Medium"
     },
     "f3bcab8221f3da2ca7368568436cf7068ef616a5bb68af71a8716d7e5a5968ef": {
-      "last_seen_published_at_utc": "2026-11-29T11:00:10+02:00",
-      "last_seen_at_utc": "2026-11-29T15:16:48+02:00",
+      "last_seen_published_at_utc": "2026-11-30T09:31:22+02:00",
+      "last_seen_at_utc": "2026-11-30T10:06:02+02:00",
       "source_name": "Help Net Security"
     },
     "6ad0e4e3703443624f86a08fb9c3100a625f30996113c30b0729b58ee8e1635d": {
@@ -371,16 +371,6 @@
     }
   },
   "sent_fingerprints": {
-    "fb45386c163a86f25388eeddfdae5ff6f858b3e8713a0ed9308138cc17f49604": "2026-10-16T02:02:53+03:00",
-    "277ee723bdad90e641cd85840ad9959b03fda59d63924aed756d53aa27045b84": "2026-10-16T02:02:53+03:00",
-    "cbffcd60fe074644a5e61da34d9ceda1d891085e52f0a70d84cbf823d7718d32": "2026-10-16T02:02:53+03:00",
-    "a1d2e11fd1b85f62858df599713393ae132bedced3d3be4a8f7be085279dc1c8": "2026-10-16T02:02:53+03:00",
-    "720aead2e83c6e7a61f951784f352dffd2ea3f76df50268584d6d8e7a8629150": "2026-10-16T02:02:53+03:00",
-    "0cb517d14caf2d6f1c94768d40f00a42d131985fda7ffabbddcd3b54ab3e3deb": "2026-10-16T02:02:53+03:00",
-    "f5d27de7b3d19077a83850a9062d0f5ea5ee8575f0f6e375fe0f13e2d5613249": "2026-10-16T02:02:53+03:00",
-    "98c4a31f485f5deaa57b44586ce0f316464fd06e79e03e32670edc56cfbafd26": "2026-10-16T02:02:53+03:00",
-    "6608d0381ba25455517543e6b0fc9dac0dc13a47669bc7258ecb7e228d30a1e4": "2026-10-16T07:25:17+03:00",
-    "94239dccdbc726c6e53eb9712772bfbde585dca8926226e101a96ccfe70f2f3c": "2026-10-16T07:25:17+03:00",
     "1f490f159f5200d20ff2f5c5f9076c51ce9187a3961a088f9fc9e35f9fb563b4": "2026-10-16T16:12:58+03:00",
     "0d1894805a87165026471b0d56b8bd8137344c97a10660ec03e6e8ac9af8757f": "2026-10-16T16:12:58+03:00",
     "a46dd431fa661206de40d4ec669a572a99bf64754d138733e4acf4a87e8ead6a": "2026-10-16T16:12:58+03:00",
@@ -3287,7 +3277,17 @@
     "bfee0bc2b231915ebee314986e1a8c40fafa6efe760aea91b27e069a7e341eef": "2026-11-30T00:39:16+02:00",
     "4093fac966533faaf7f09a096d7b843f3c77f2a98f3acd1133e46aef06a3aef4": "2026-11-30T00:39:16+02:00",
     "57d8190c47011435dbb52362ed334927612bf460195567f1f518986d9439ea09": "2026-11-30T00:39:16+02:00",
-    "5e6505e7af833a44a08480640a2e72fb66a8befdbadbb9833ae184fb02087e12": "2026-11-30T00:39:16+02:00"
+    "5e6505e7af833a44a08480640a2e72fb66a8befdbadbb9833ae184fb02087e12": "2026-11-30T00:39:16+02:00",
+    "4332f21d0fc713ecabcd8ccc09b71af7cc7eadad59eeea0fff674c29ea465ef9": "2026-11-30T10:06:02+02:00",
+    "448521baa988d9a28f4625c887bc644743c2d736949228454a3f8e7233e70e31": "2026-11-30T10:06:02+02:00",
+    "bb4c4b9678bd76083defd4756cc09d0502cf41d279a4e9ccd100120e161c4500": "2026-11-30T10:06:02+02:00",
+    "24548afc0f68e87c057bc9cd89ab5e443413f1a12da225226d54ef1c514f7066": "2026-11-30T10:06:02+02:00",
+    "f18ed8d79e467fd1653c55e131bbe9378d17aa1a752f3e02ca4fc098c883b95d": "2026-11-30T10:06:02+02:00",
+    "c4b813698779d8c92519cc60aa6b7260d544b117ccb75d1edf0b4d3a5d332ed8": "2026-11-30T10:06:02+02:00",
+    "85569834a83ca4734a612342820ba384a84065710140a8d12666fc6b0a0fa6ab": "2026-11-30T10:06:02+02:00",
+    "5c9d7489fcb2ee50cccb3b7a854f45f0b7a49507a33675d6cd493310912e23af": "2026-11-30T10:06:02+02:00",
+    "9a173e1715de458ed94e870108c9cfab1eca3d7ccf8fddb2607b60d81c5cca37": "2026-11-30T10:06:02+02:00",
+    "35374b8a8f3a683252e0f18873c75843b40ea08fa5f3dd9df1094cd306c58e4e": "2026-11-30T10:06:02+02:00"
   },
-  "updated_by_run_id": "46318959194"
+  "updated_by_run_id": "46378777705"
 }
