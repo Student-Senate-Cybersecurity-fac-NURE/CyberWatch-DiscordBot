@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "created_at_utc": "2026-04-28T13:02:12+03:00",
-  "updated_at_utc": "2026-12-26T07:45:57+02:00",
-  "last_successful_run_at_utc": "2026-12-26T07:45:58+02:00",
+  "updated_at_utc": "2026-12-26T16:53:03+02:00",
+  "last_successful_run_at_utc": "2026-12-26T16:53:03+02:00",
   "feeds": {
     "77c8ce0c6f94839664c4094a5ecfeaa1305840c298aec01cffa87b081a81501c": {
       "last_seen_published_at_utc": "2026-12-22T22:54:00+02:00",
@@ -35,8 +35,8 @@
       "source_name": "The Hacker News"
     },
     "dc34ea789fd5025957c820b1241ba574c20299ace8858aa7d025955495807449": {
-      "last_seen_published_at_utc": "2026-12-26T01:24:29+02:00",
-      "last_seen_at_utc": "2026-12-26T07:44:34+02:00",
+      "last_seen_published_at_utc": "2026-12-26T09:40:51+02:00",
+      "last_seen_at_utc": "2026-12-26T16:52:07+02:00",
       "source_name": "Security Affairs"
     },
     "d29b593216a19af377c55ba16cfe22502754eb8580602692ddbde81a70c4a635": {
@@ -60,8 +60,8 @@
       "source_name": "Technical Information Security Content & Discussion"
     },
     "0c4bfb440f8092770d4cadbd62ee55a36c8b2d5cf237b28255e7d2af8102148e": {
-      "last_seen_published_at_utc": "2026-12-23T20:00:03+02:00",
-      "last_seen_at_utc": "2026-12-23T20:57:23+02:00",
+      "last_seen_published_at_utc": "2026-12-26T14:00:11+02:00",
+      "last_seen_at_utc": "2026-12-26T16:52:07+02:00",
       "source_name": "Articles"
     },
     "2027e0e4a9673fd9c4bdce1b7d4896f97629dfcbcfe6e21685552a38c35cd663": {
@@ -70,8 +70,8 @@
       "source_name": "Schneier on Security"
     },
     "d9ea00f5ec52a41f0583f553cb190277e4cd40796452c369ba280e7e41978c88": {
-      "last_seen_published_at_utc": "2026-12-25T17:21:32+02:00",
-      "last_seen_at_utc": "2026-12-25T17:40:19+02:00",
+      "last_seen_published_at_utc": "2026-12-26T16:31:40+02:00",
+      "last_seen_at_utc": "2026-12-26T16:52:07+02:00",
       "source_name": "Bleeping Computer"
     },
     "91d9881fa194685fa593fc500b2cfb5d5c0b6522336821a547a9b2178f9f800d": {
@@ -105,8 +105,8 @@
       "source_name": "The Record from Recorded Future News"
     },
     "23552ce9b4f7cd04d59844b37a066816ffc7e011ae5220c0e0a0d89ebe3fb453": {
-      "last_seen_published_at_utc": "2026-12-25T19:01:59+02:00",
-      "last_seen_at_utc": "2026-12-25T23:17:08+02:00",
+      "last_seen_published_at_utc": "2026-12-26T15:46:05+02:00",
+      "last_seen_at_utc": "2026-12-26T16:52:07+02:00",
       "source_name": "Deeplinks"
     },
     "b3b0cbe741e82377185e2c350376b2b711669ec95297a603a58d1afdd854b4b8": {
@@ -200,8 +200,8 @@
       "source_name": "Full Disclosure"
     },
     "54c82d1e3b57f4e637fcac5123d1bd29750cfc9c60b68c9504d3a594fb6cc40f": {
-      "last_seen_published_at_utc": "2026-12-26T00:10:54+02:00",
-      "last_seen_at_utc": "2026-12-26T07:44:34+02:00",
+      "last_seen_published_at_utc": "2026-12-26T10:47:44+02:00",
+      "last_seen_at_utc": "2026-12-26T16:52:07+02:00",
       "source_name": "The Hacker News"
     },
     "4b3f20cce0f7c6c37b257785602350eca8358d1062c320f8efd626bb5f8bf8d7": {
@@ -260,8 +260,8 @@
       "source_name": "Help Net Security"
     },
     "6ad0e4e3703443624f86a08fb9c3100a625f30996113c30b0729b58ee8e1635d": {
-      "last_seen_published_at_utc": "2026-12-16T17:42:30+02:00",
-      "last_seen_at_utc": "2026-12-17T01:00:52+02:00",
+      "last_seen_published_at_utc": "2026-12-26T15:40:30+02:00",
+      "last_seen_at_utc": "2026-12-26T16:52:07+02:00",
       "source_name": "DaVinci Forensics"
     },
     "7021bd7bb16999386bdcc758a374b71b8429e3766cc0bf06a4fcfbdaf5ca8cd3": {
@@ -381,21 +381,6 @@
     }
   },
   "sent_fingerprints": {
-    "e5ad7374cc0c9ab158167b3c9ebabfd9f2819c473fa93471a790cea43c07e7a5": "2026-11-11T08:05:12+02:00",
-    "2e55ffae83a67bec9211b0e839a5cbab8a1ccec349ddc0fe2a79194e75ee40d0": "2026-11-11T08:05:12+02:00",
-    "c12202fbf83d70eceb2f81604bb5e803311317ddeb62fb8f8d0024ecb90ab85a": "2026-11-11T08:05:12+02:00",
-    "e568e49f8395a9af366c6dc2c861ba29e3630c9f9146ccacaa16f847fa45a821": "2026-11-11T08:05:12+02:00",
-    "3eaa850151e5dbc5e47df831edff8851826d905e8741043307c10c727ea4c199": "2026-11-11T08:05:12+02:00",
-    "eb534709074456a275d11be09441ad684f94c8665d762f15bc250c79c292c2d0": "2026-11-11T08:05:12+02:00",
-    "2d10af4df8870e5f3de900577a9fc78f9eee8a99a64fcec3ede856e2a16fb374": "2026-11-11T08:05:12+02:00",
-    "41d5d584ee43a8d50e4de30dd4a861c1709b64987524f10e6a7db231c816cdbd": "2026-11-11T08:05:12+02:00",
-    "56cb6f06a064d283d17c7213a14faf41db1de2685c6c47d664bf94a1a837b7cf": "2026-11-11T08:05:12+02:00",
-    "ec7b0f2031dd4507da73b4bab772b250a4632d5583686d490f629389487857e8": "2026-11-11T08:05:12+02:00",
-    "cf8317509ce013b4c10ce2fe84198f8f1a1c8eaa82621da5cd476a1fce9a67c7": "2026-11-11T08:05:12+02:00",
-    "f7312b34d61632a5618048c0195114e9046f9e5f0b264ec7a2b5196f415fd978": "2026-11-11T08:05:12+02:00",
-    "d78c3736e676e06152a8858365d9570b390c33c06db4d00c48f9c94e4764b81b": "2026-11-11T08:05:12+02:00",
-    "49f33806e26ef8aa15c11acc2907007b44d06dfa996b31e68c6c8151d643bd8b": "2026-11-11T08:05:12+02:00",
-    "4c66cfa978bda1ff1bbd670f59ed1dcf7d71743b1d37d068554462078d3b7464": "2026-11-11T08:05:12+02:00",
     "6544be968a83bd30bf7f26040495b2f06a3612b0d919305dc8c36c4b2c9d1e8b": "2026-11-11T18:06:31+02:00",
     "2d062e86f77a8d57d1cbc6d293dd655362e0bd05c12896b78e48e475b751f3f5": "2026-11-11T18:06:31+02:00",
     "fb3f3bdaaf829e852bacf1e56322acc10ac7ef815565b5ac59de2e4ce6398f77": "2026-11-11T18:06:31+02:00",
@@ -3241,7 +3226,14 @@
     "a9ecce552769a5f45d07bf726ab28de1c6ab4cf3457ee7c9c1b1766c427ab17e": "2026-12-25T23:17:08+02:00",
     "15842115269dbd70ca9001a4e9b38fe5c88317fb047a9b7693d8f0daf50f777f": "2026-12-26T07:44:34+02:00",
     "666b350121bc286fdb94da0cd0706b145773419189ac983b1969d2ad89490581": "2026-12-26T07:44:34+02:00",
-    "b7bba6304326ce6bf7c78db9af1a7306dfdcdbb01f8fed8e559978974de45be9": "2026-12-26T07:44:34+02:00"
+    "b7bba6304326ce6bf7c78db9af1a7306dfdcdbb01f8fed8e559978974de45be9": "2026-12-26T07:44:34+02:00",
+    "fff88b006bb6afaf54bd2392c0398ee574922f57d67571bc5b8e33936f4d336b": "2026-12-26T16:52:07+02:00",
+    "b432a8689c9b584d686872f26fd1de3d2f06938a0d689b077986e4e9cf64dbc4": "2026-12-26T16:52:07+02:00",
+    "b510ff50422201d1520cff3388e6ba0a2d2c2a3c6eaa76df9042b2b3b379d9df": "2026-12-26T16:52:07+02:00",
+    "82525e9784194b54fc452db83a8f1a50d09fecfd047c63f6b3390b2ce6c9aa9d": "2026-12-26T16:52:07+02:00",
+    "a701daab6e064f550d141f5f9996148c5064f5316caf515540b184a20e12e9f3": "2026-12-26T16:52:07+02:00",
+    "141f8849681d8a469b73180ecbf49c0072e36c8218bcc7c25e601c11fcd1cbca": "2026-12-26T16:52:07+02:00",
+    "6d3e1450cd2eb9990cd1635ec6d5015c85a3b71818cd0aae17f0937ade20dfa9": "2026-12-26T16:52:07+02:00"
   },
-  "updated_by_run_id": "51904659563"
+  "updated_by_run_id": "51963916056"
 }
