@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "created_at_utc": "2026-04-28T13:02:12+03:00",
-  "updated_at_utc": "2026-12-27T01:39:17+02:00",
-  "last_successful_run_at_utc": "2026-12-27T01:39:17+02:00",
+  "updated_at_utc": "2026-12-27T07:36:25+02:00",
+  "last_successful_run_at_utc": "2026-12-27T07:36:25+02:00",
   "feeds": {
     "77c8ce0c6f94839664c4094a5ecfeaa1305840c298aec01cffa87b081a81501c": {
       "last_seen_published_at_utc": "2026-12-22T22:54:00+02:00",
@@ -35,8 +35,8 @@
       "source_name": "The Hacker News"
     },
     "dc34ea789fd5025957c820b1241ba574c20299ace8858aa7d025955495807449": {
-      "last_seen_published_at_utc": "2026-12-26T20:02:12+02:00",
-      "last_seen_at_utc": "2026-12-26T22:05:26+02:00",
+      "last_seen_published_at_utc": "2026-12-27T02:02:40+02:00",
+      "last_seen_at_utc": "2026-12-27T07:35:12+02:00",
       "source_name": "Security Affairs"
     },
     "d29b593216a19af377c55ba16cfe22502754eb8580602692ddbde81a70c4a635": {
@@ -3172,7 +3172,8 @@
     "65dc3a10a5c662fdf14d0d949522dcb98fcdc4a1b63443fd832f4a947ba0e322": "2026-12-26T22:05:26+02:00",
     "d98bfeca09e6529436e4bb13f5a5cc6f41c78724c56e87310d93f2e260f64c83": "2026-12-26T22:05:26+02:00",
     "e748129356cfaff59638d2c98732e67fcb59850ccd2dad76f68b03f18ab8c1ea": "2026-12-26T22:05:26+02:00",
-    "daa77cb3cb6b1c8d8c2ef0fd6c72b1c189343f0f5cc68810e85497c69fc5d80c": "2026-12-26T22:05:26+02:00"
+    "daa77cb3cb6b1c8d8c2ef0fd6c72b1c189343f0f5cc68810e85497c69fc5d80c": "2026-12-26T22:05:26+02:00",
+    "621d97c1f8eeb6199674749af0bc8a95265c17d122345d9b2b90d3b666c9a458": "2026-12-27T07:35:12+02:00"
   },
-  "updated_by_run_id": "52026010991"
+  "updated_by_run_id": "52063523104"
 }
