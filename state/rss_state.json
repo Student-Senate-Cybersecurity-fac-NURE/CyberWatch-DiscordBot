@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "created_at_utc": "2026-04-28T13:02:12+03:00",
-  "updated_at_utc": "2026-12-30T08:10:11+02:00",
-  "last_successful_run_at_utc": "2026-12-30T08:10:11+02:00",
+  "updated_at_utc": "2026-12-30T18:44:07+02:00",
+  "last_successful_run_at_utc": "2026-12-30T18:44:09+02:00",
   "feeds": {
     "77c8ce0c6f94839664c4094a5ecfeaa1305840c298aec01cffa87b081a81501c": {
       "last_seen_published_at_utc": "2026-12-22T22:54:00+02:00",
@@ -15,8 +15,8 @@
       "source_name": "Latest stories for ZDNET in Security"
     },
     "30965a2c1d597de2f3c9ed1b36d5edceca23b1631476df2be589c1e8e35891ff": {
-      "last_seen_published_at_utc": "2026-12-28T16:36:58+02:00",
-      "last_seen_at_utc": "2026-12-28T20:57:06+02:00",
+      "last_seen_published_at_utc": "2026-12-30T16:30:42+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Have I been pwned? latest breaches"
     },
     "3e47570b0c89c897c5d4319b8a2b5fd9b36a768f5d7ba7f67176098e16f0811e": {
@@ -35,8 +35,8 @@
       "source_name": "The Hacker News"
     },
     "dc34ea789fd5025957c820b1241ba574c20299ace8858aa7d025955495807449": {
-      "last_seen_published_at_utc": "2026-12-29T23:11:23+02:00",
-      "last_seen_at_utc": "2026-12-30T00:11:53+02:00",
+      "last_seen_published_at_utc": "2026-12-30T16:40:47+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Security Affairs"
     },
     "d29b593216a19af377c55ba16cfe22502754eb8580602692ddbde81a70c4a635": {
@@ -45,8 +45,8 @@
       "source_name": "www.crowdstrike.com/blog"
     },
     "1c944410f3c64db869c30b11957ea3b7d7f1db2a4ff30c78df28cee79c36c545": {
-      "last_seen_published_at_utc": "2026-12-29T13:53:00+02:00",
-      "last_seen_at_utc": "2026-12-29T14:24:51+02:00",
+      "last_seen_published_at_utc": "2026-12-30T15:11:00+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Malwarebytes Unpacked"
     },
     "852650ccf6c37cf65dae8352f0d05d556cab5e31a6ccaf89fa3478fdd6263d73": {
@@ -70,8 +70,8 @@
       "source_name": "Schneier on Security"
     },
     "d9ea00f5ec52a41f0583f553cb190277e4cd40796452c369ba280e7e41978c88": {
-      "last_seen_published_at_utc": "2026-12-29T22:36:45+02:00",
-      "last_seen_at_utc": "2026-12-30T00:11:53+02:00",
+      "last_seen_published_at_utc": "2026-12-30T18:31:42+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Bleeping Computer"
     },
     "91d9881fa194685fa593fc500b2cfb5d5c0b6522336821a547a9b2178f9f800d": {
@@ -80,13 +80,13 @@
       "source_name": "Checkpoint Research"
     },
     "3e90867f722ece9d8d1161e332a93a0c16b194c6aae54cee52bf6fcf2eda62c5": {
-      "last_seen_published_at_utc": "2026-12-30T04:00:00+02:00",
-      "last_seen_at_utc": "2026-12-30T08:08:54+02:00",
+      "last_seen_published_at_utc": "2026-12-30T16:00:00+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Dark Reading"
     },
     "084ff53b00f07c2c5e8c122c7c834ce28c40da2a239a8e95491f2580265d71df": {
-      "last_seen_published_at_utc": "2026-12-29T07:00:00+02:00",
-      "last_seen_at_utc": "2026-12-29T14:24:51+02:00",
+      "last_seen_published_at_utc": "2026-12-30T15:00:00+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Huntress Blog"
     },
     "596a852c6a1de93e018daa1e4f6dad46641e1b366f7724123ece8544cc6fa889": {
@@ -100,8 +100,8 @@
       "source_name": "Business Insider"
     },
     "16b25a633f469ca3ef7c66a4b280e72ddec834d32c8aee68d41a0ffeb34e894f": {
-      "last_seen_published_at_utc": "2026-12-29T23:19:00+02:00",
-      "last_seen_at_utc": "2026-12-30T00:11:53+02:00",
+      "last_seen_published_at_utc": "2026-12-30T15:15:00+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "The Record from Recorded Future News"
     },
     "23552ce9b4f7cd04d59844b37a066816ffc7e011ae5220c0e0a0d89ebe3fb453": {
@@ -165,8 +165,8 @@
       "source_name": "Cisco Security Advisory"
     },
     "43bece994e5bb4666b1cef116492d293645883ff6bc571ee7a8fe6a8b8fba830": {
-      "last_seen_published_at_utc": "2026-12-29T20:53:43+02:00",
-      "last_seen_at_utc": "2026-12-30T00:11:53+02:00",
+      "last_seen_published_at_utc": "2026-12-30T08:01:12+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Security on TechRepublic"
     },
     "16b9c83b849a4f6aa96e84d6c5219335ce8143eb36377d1a492ef1187e1e6018": {
@@ -200,8 +200,8 @@
       "source_name": "Full Disclosure"
     },
     "54c82d1e3b57f4e637fcac5123d1bd29750cfc9c60b68c9504d3a594fb6cc40f": {
-      "last_seen_published_at_utc": "2026-12-30T07:18:45+02:00",
-      "last_seen_at_utc": "2026-12-30T08:08:54+02:00",
+      "last_seen_published_at_utc": "2026-12-30T17:18:58+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "The Hacker News"
     },
     "4b3f20cce0f7c6c37b257785602350eca8358d1062c320f8efd626bb5f8bf8d7": {
@@ -255,8 +255,8 @@
       "source_name": "Netflix TechBlog - Medium"
     },
     "f3bcab8221f3da2ca7368568436cf7068ef616a5bb68af71a8716d7e5a5968ef": {
-      "last_seen_published_at_utc": "2026-12-30T07:30:31+02:00",
-      "last_seen_at_utc": "2026-12-30T08:08:54+02:00",
+      "last_seen_published_at_utc": "2026-12-30T08:30:40+02:00",
+      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
       "source_name": "Help Net Security"
     },
     "6ad0e4e3703443624f86a08fb9c3100a625f30996113c30b0729b58ee8e1635d": {
@@ -381,13 +381,6 @@
     }
   },
   "sent_fingerprints": {
-    "227ccb2086795fd5564b0b55273d2576b03cf1b84d089570a6401b71b9728d1f": "2026-11-15T17:37:34+02:00",
-    "860abb3daa3d51175cb05530e2e552a664f21d9fa2882138e5e50daf652d8ac9": "2026-11-15T17:37:34+02:00",
-    "51ea57ea47c71a6536658c31921f7853e4ba008f79bd4708db86a94ce02d6859": "2026-11-15T17:37:34+02:00",
-    "106d4348e3ebb21228e62584033b809b86e943968ea93e0b8c8c0f2c8babc21c": "2026-11-15T17:37:34+02:00",
-    "e8d3fae0d0af4e231b80321d3f8ea94ae937394355eb2ba77a86a49240f2334d": "2026-11-15T17:37:34+02:00",
-    "095142f842dfe59b19c0b0b452d7fdcf6326e03af03c3d5ddf08ddc317937e8f": "2026-11-15T17:37:34+02:00",
-    "7461a37eea930d4053f92bb6e330a288f469f9cd249d63f64ee1b95f66f6e448": "2026-11-15T17:37:34+02:00",
     "e1a5bd9ca4177a62639f530144a2f41e2be3bddc745acfffa1d4be760c9e6d95": "2026-11-15T23:00:13+02:00",
     "13875a3e3e87f0095c9998f581621009e38938b237a46f48365f9092115f81b7": "2026-11-15T23:00:13+02:00",
     "7726c43fb7d1e3facef31fed738ff4f3a199eff20817df5720c5f15e8b4b30e7": "2026-11-15T23:00:13+02:00",
@@ -3101,7 +3094,31 @@
     "5d7eaaac06d0391bd68f92abe86210d80b5e7fea8ed5c30890f1ea1e24a85168": "2026-12-30T08:08:54+02:00",
     "bb926e75abdc4ba8c61e72c6839e6414cb48ce75d8fe4a8dfd5ccae2f60c70dc": "2026-12-30T08:08:54+02:00",
     "04281637f60218046d922710c1f3f411f0f02d57ce7797a1a059c98b8814f62b": "2026-12-30T08:08:54+02:00",
-    "d007c7d04a43bf7c18be0892a4c907d46384d7197b20c006cada25321be68cfc": "2026-12-30T08:08:54+02:00"
+    "d007c7d04a43bf7c18be0892a4c907d46384d7197b20c006cada25321be68cfc": "2026-12-30T08:08:54+02:00",
+    "23bc5c37cb1dfe53a717b41e93408834fcbf989a51ac6a7125a900f4038642b9": "2026-12-30T18:42:27+02:00",
+    "22be094a941ea7da2c74046a8d9992df5f02f22b6c96a0e8b4f129245799da13": "2026-12-30T18:42:27+02:00",
+    "c9764aa74a2c2c0a49c82bb46f1cfc682afe3e10016155aa934143b9a0b37b94": "2026-12-30T18:42:27+02:00",
+    "0ce0936a41fbf6c277ec7604ba06cb924724a8157eb92d3d69b7c9792e36751f": "2026-12-30T18:42:27+02:00",
+    "c6d171e94c676571a90228b837db1860598ea5c41d4dbf09140d7637fac9bb9c": "2026-12-30T18:42:27+02:00",
+    "c67dabae4930d1e54a945dfc6ceea77696b0ba7d8888dd5a6ed6a9dc3ee53269": "2026-12-30T18:42:27+02:00",
+    "af5956e00b9ef3f4042990e997461bf347bbeddf091c643210cc214af4e2f8f1": "2026-12-30T18:42:27+02:00",
+    "1e1683108c07d8f6b6bae03280425396aa7aa8115e6515f8cf48b584370b899a": "2026-12-30T18:42:27+02:00",
+    "dded5eed8326dcb95e3431b8402890858b46d432acdcaf9110bbc4b13ae2ebf7": "2026-12-30T18:42:27+02:00",
+    "014c3e7411709947208f219a4e1f5123bd8d97a31c9a34dcedb5b37224fd1c39": "2026-12-30T18:42:27+02:00",
+    "ac3a77aba5803adb0840c70266c2e05455b01d904dde9654ac0288438738747d": "2026-12-30T18:42:27+02:00",
+    "a0f674896b96f3f513e9063c48df8ce9884e3aa2e14657c3d2b17ad9dd650817": "2026-12-30T18:42:27+02:00",
+    "f2e394ebfe7fb5e1f0c5be3096a39a7a8b260913306f4cb0219dd34f94346e23": "2026-12-30T18:42:27+02:00",
+    "e23b021432b1ed5bdb03282a8997a19bfa3af7de46e1f6e3e810c7290975e78e": "2026-12-30T18:42:27+02:00",
+    "6459679ed8857f0f7d9f211b549d6a96d5041ca1e8869732867a8de480db723f": "2026-12-30T18:42:27+02:00",
+    "f2a602067165bc02036245b8900128614057fae8a36a6af29346711c91b6aa17": "2026-12-30T18:42:27+02:00",
+    "9028d71550296032c7440aa362cc217695f133fa49c42c00f3c03c0d67881a51": "2026-12-30T18:42:27+02:00",
+    "6fc65cb26245f4d9ff171a04037f8a9c933ca4e3a0c1a449829283682626be9d": "2026-12-30T18:42:27+02:00",
+    "8e2fe836386b8d47e4aaba0af904903459298b4b57edc3f828a2c8a02a768d07": "2026-12-30T18:42:27+02:00",
+    "6318fd36937668318dd8be6e717d978fb5a17cc4879bea5d0b3f3550bbb0b644": "2026-12-30T18:42:27+02:00",
+    "f9b0d88e437b2312fe3d667d9cd0ce6e6fd5dc673d69c50a0198d4792ddbd000": "2026-12-30T18:42:27+02:00",
+    "f22a553b61b5373ab4b847de5923174f3c50bef4eff4abfa8444c024c95ddf19": "2026-12-30T18:42:27+02:00",
+    "2326a09327aa0f419ca8f0d2a7a5c5472ae658cf0e6ac7a2c3503844d5454b98": "2026-12-30T18:42:27+02:00",
+    "f60c8c36d9e4cac23d8540b395b1c9d837f90a2303afa053838ea98b955c82e5": "2026-12-30T18:42:27+02:00"
   },
-  "updated_by_run_id": "52692204638"
+  "updated_by_run_id": "52786589359"
 }
