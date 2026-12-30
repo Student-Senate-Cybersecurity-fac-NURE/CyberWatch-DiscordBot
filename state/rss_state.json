@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "created_at_utc": "2026-04-28T13:02:12+03:00",
-  "updated_at_utc": "2026-12-30T18:44:07+02:00",
-  "last_successful_run_at_utc": "2026-12-30T18:44:09+02:00",
+  "updated_at_utc": "2026-12-31T00:02:10+02:00",
+  "last_successful_run_at_utc": "2026-12-31T00:02:11+02:00",
   "feeds": {
     "77c8ce0c6f94839664c4094a5ecfeaa1305840c298aec01cffa87b081a81501c": {
       "last_seen_published_at_utc": "2026-12-22T22:54:00+02:00",
@@ -35,8 +35,8 @@
       "source_name": "The Hacker News"
     },
     "dc34ea789fd5025957c820b1241ba574c20299ace8858aa7d025955495807449": {
-      "last_seen_published_at_utc": "2026-12-30T16:40:47+02:00",
-      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
+      "last_seen_published_at_utc": "2026-12-30T20:51:32+02:00",
+      "last_seen_at_utc": "2026-12-31T00:00:55+02:00",
       "source_name": "Security Affairs"
     },
     "d29b593216a19af377c55ba16cfe22502754eb8580602692ddbde81a70c4a635": {
@@ -60,8 +60,8 @@
       "source_name": "Technical Information Security Content & Discussion"
     },
     "0c4bfb440f8092770d4cadbd62ee55a36c8b2d5cf237b28255e7d2af8102148e": {
-      "last_seen_published_at_utc": "2026-12-30T00:55:01+02:00",
-      "last_seen_at_utc": "2026-12-30T08:08:54+02:00",
+      "last_seen_published_at_utc": "2026-12-30T22:34:10+02:00",
+      "last_seen_at_utc": "2026-12-31T00:00:55+02:00",
       "source_name": "Articles"
     },
     "2027e0e4a9673fd9c4bdce1b7d4896f97629dfcbcfe6e21685552a38c35cd663": {
@@ -100,13 +100,13 @@
       "source_name": "Business Insider"
     },
     "16b25a633f469ca3ef7c66a4b280e72ddec834d32c8aee68d41a0ffeb34e894f": {
-      "last_seen_published_at_utc": "2026-12-30T15:15:00+02:00",
-      "last_seen_at_utc": "2026-12-30T18:42:27+02:00",
+      "last_seen_published_at_utc": "2026-12-30T22:52:00+02:00",
+      "last_seen_at_utc": "2026-12-31T00:00:55+02:00",
       "source_name": "The Record from Recorded Future News"
     },
     "23552ce9b4f7cd04d59844b37a066816ffc7e011ae5220c0e0a0d89ebe3fb453": {
-      "last_seen_published_at_utc": "2026-12-29T19:27:16+02:00",
-      "last_seen_at_utc": "2026-12-30T00:11:53+02:00",
+      "last_seen_published_at_utc": "2026-12-30T18:52:49+02:00",
+      "last_seen_at_utc": "2026-12-31T00:00:55+02:00",
       "source_name": "Deeplinks"
     },
     "b3b0cbe741e82377185e2c350376b2b711669ec95297a603a58d1afdd854b4b8": {
@@ -155,8 +155,8 @@
       "source_name": "Cisco"
     },
     "484030fbcc9053ce4977637e90b6d3902adbcfde4071f9c66b7974a126944c0b": {
-      "last_seen_published_at_utc": "2026-12-24T00:22:29+02:00",
-      "last_seen_at_utc": "2026-12-24T02:14:38+02:00",
+      "last_seen_published_at_utc": "2026-12-30T23:00:00+02:00",
+      "last_seen_at_utc": "2026-12-31T00:00:55+02:00",
       "source_name": "Microsoft Security Blog"
     },
     "31734d9b3aef81d8b4aae547bb4912b13238de242ffdfeddaa2ca5e090d3ba62": {
@@ -235,8 +235,8 @@
       "source_name": "Rational Security"
     },
     "df4b3e16817f7694ef23349873bac8c67cecc34d2504a1cf1e93bb41c45a4a6b": {
-      "last_seen_published_at_utc": "2026-12-28T17:00:14+02:00",
-      "last_seen_at_utc": "2026-12-28T20:57:06+02:00",
+      "last_seen_published_at_utc": "2026-12-30T23:00:43+02:00",
+      "last_seen_at_utc": "2026-12-31T00:00:55+02:00",
       "source_name": "Unit 42"
     },
     "e5f73f26e22ff2d07d79d41264ba9871a3a07d8cc4c7760d36ab2405eb1c62ee": {
@@ -381,11 +381,6 @@
     }
   },
   "sent_fingerprints": {
-    "e1a5bd9ca4177a62639f530144a2f41e2be3bddc745acfffa1d4be760c9e6d95": "2026-11-15T23:00:13+02:00",
-    "13875a3e3e87f0095c9998f581621009e38938b237a46f48365f9092115f81b7": "2026-11-15T23:00:13+02:00",
-    "7726c43fb7d1e3facef31fed738ff4f3a199eff20817df5720c5f15e8b4b30e7": "2026-11-15T23:00:13+02:00",
-    "6e658f84204993db4d0117efcb9ef6e64e3250f617a95c03b0ee5159a2dcc664": "2026-11-15T23:00:13+02:00",
-    "0143eeea9dba60d5f88bd60ed6928ca2c5d0f128630f8de158fdf53e09e5b5ca": "2026-11-15T23:00:13+02:00",
     "fdc369948c2e3c87dcb13610c0f0e9d76be08bbdcc473c8903513c96aacbc603": "2026-11-16T08:18:53+02:00",
     "3f6cfc7a06f186989935b9142e9e4e0b606b01db152ea957dd6fc11010bb629f": "2026-11-16T08:18:53+02:00",
     "6b8b479c0c0fa274acffc97098e1c4ba7d91b79a42dcae86b64e4a528934a5ef": "2026-11-16T08:18:53+02:00",
@@ -3118,7 +3113,16 @@
     "f9b0d88e437b2312fe3d667d9cd0ce6e6fd5dc673d69c50a0198d4792ddbd000": "2026-12-30T18:42:27+02:00",
     "f22a553b61b5373ab4b847de5923174f3c50bef4eff4abfa8444c024c95ddf19": "2026-12-30T18:42:27+02:00",
     "2326a09327aa0f419ca8f0d2a7a5c5472ae658cf0e6ac7a2c3503844d5454b98": "2026-12-30T18:42:27+02:00",
-    "f60c8c36d9e4cac23d8540b395b1c9d837f90a2303afa053838ea98b955c82e5": "2026-12-30T18:42:27+02:00"
+    "f60c8c36d9e4cac23d8540b395b1c9d837f90a2303afa053838ea98b955c82e5": "2026-12-30T18:42:27+02:00",
+    "bd464b508a449888c957afe6e4c4ed51fb53de3f1f766d2d32216ce13a99f88b": "2026-12-31T00:00:55+02:00",
+    "f47611996b375f07f5ff2f52f9c8106b33d7dd6baf5ff35ca93fcead40fa44b1": "2026-12-31T00:00:55+02:00",
+    "10c71bc7e7cc99f920eba6f990911f2b79e6b6a03203603ffb5ca47e84e263d8": "2026-12-31T00:00:55+02:00",
+    "26c3fb8eb59c21d99ca42c3d7708337a26091cb8239951e09753aeac561e8216": "2026-12-31T00:00:55+02:00",
+    "2c7612a2b43d70ea8db3d3515ad12bd5da758a432c49c89efb669f8966a425e9": "2026-12-31T00:00:55+02:00",
+    "e48a4f3d48dba63f2852570d16bc80ad0bd95d9c868329aa09ca60eed1870675": "2026-12-31T00:00:55+02:00",
+    "d911e4161b3774b464e07936b3f755172de3e104c0f011ba9a400d01616ba819": "2026-12-31T00:00:55+02:00",
+    "3235fc1ceed6b15b148b1ff7ddbb43ffe743aea6b99303724d7b96a29c384649": "2026-12-31T00:00:55+02:00",
+    "ba29c36ffd03a81d43c2ba3d24e44aebed0779846e92163fea5a3278411d6141": "2026-12-31T00:00:55+02:00"
   },
-  "updated_by_run_id": "52786589359"
+  "updated_by_run_id": "52848695001"
 }
